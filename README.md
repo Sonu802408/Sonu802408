@@ -3,9 +3,9 @@
 <!-- 🌊 Animated Neon Gradient Header -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,11,21&height=220&section=header&text=⚡%20Sonu%20Kumar%20⚡&fontSize=48&fontAlignY=36&desc=Full-Stack%20MERN%20Engineer%20•%20Open%20Source%20Contributor&descAlignY=60&descFontSize=20&fontColor=ffffff" width="100%" />
 
-<!-- ⚡ Multi-line Dynamic Typing Animation -->
+<!-- ⚡ 100% Working Dynamic Typing Animation -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2500&pause=1000&color=00F0FF&center=true&vCenter=true&multiline=true&width=750&height=80&lines=👋+Hey+there!+I'm+Sonu+Kumar.;💻+Building+High-Performance+MERN+Web+Apps.;🚀+Vite+•+React+•+Node.js+•+Express+•+MongoDB+Atlas.;🎯+Ready+for+Exciting+Tech+Internships+%26+Roles!" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00F0FF&center=true&vCenter=true&width=650&lines=Hey+there!+I'm+Sonu+Kumar.;Full-Stack+MERN+Web+Developer.;Building+Scalable+Production+Web+Apps.;React+•+Node.js+•+Express+•+MongoDB+Atlas.;Open+for+Engineering+Internships+%26+Roles!" alt="Typing SVG" />
 </a>
 
 <!-- 👁️ Live Visitors & Status Badges -->
@@ -27,9 +27,6 @@
     <img src="https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
-
-<!-- 🏆 Live Dynamic Trophies -->
-<img src="https://github-profile-trophy.vercel.app/?username=Sonu802408&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" width="85%" />
 
 </div>
 
@@ -93,14 +90,9 @@
 
 ---
 
-### 📈 Real-Time Dynamic Activity & Streak Graph
+### 📊 Real-Time GitHub Analytics
 
 <div align="center">
-  <!-- 🌊 Live Activity Wave Graph -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sonu802408&theme=tokyo-night&hide_border=true&area=true" width="98%" alt="Sonu's Commit Wave Graph" />
-
-  <br/><br/>
-
   <table border="0">
     <tr>
       <td width="50%">
